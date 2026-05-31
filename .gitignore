@@ -1,0 +1,63 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.crt
+/backend/.git.backup-before-github-upload/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env/
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker / data
+DockerData/
+docker_data/
+DockerData*/
+docker_data*/
+.cache/
+*.log
+logs/
+storage/
+uploads/
+data/
+nltk_data/
+
+# Local source documents / user uploads
+/backend/test_*
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.zip
+*.tar
+*.gz
+/Mermaid Chart*.svg
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Tokenizer/runtime cache generated under source tree
+/backend/app/service/core/9b5ad71b2ce5302211f9c61530b329a4922fc6a4
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
